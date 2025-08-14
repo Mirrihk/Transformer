@@ -1,17 +1,6 @@
-@"
-# IDE
 .vs/
-.idea/
-.vscode/
-
-# .NET
 bin/
 obj/
 Debug/
 Release/
 TestResults/
-
-# OS/misc
-.DS_Store
-Thumbs.db
-"@ | Out-File -Encoding ascii .gitignore
